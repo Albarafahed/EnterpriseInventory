@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Server/">
+    <Project Path="EnterpriseInventory.Api/EnterpriseInventory.Api.csproj" />
+    <Project Path="EnterpriseInventory.Application/EnterpriseInventory.Application.csproj" />
+    <Project Path="EnterpriseInventory.Domain/EnterpriseInventory.Domain.csproj" />
+    <Project Path="EnterpriseInventory.Infrastructure/EnterpriseInventory.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="../tests/EnterpriseInventory.Tests/EnterpriseInventory.Tests.csproj" />
+  </Folder>
+</Solution>
